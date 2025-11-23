@@ -1,0 +1,4 @@
+#? son kullanıcıya gösterilmicek dosyalar burda tutulur
+
+node_modules
+.env
