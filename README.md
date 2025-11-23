@@ -11,27 +11,27 @@ bulunduğun dosya konumu vs code üzerinde açar
 
 ### klasör isimleri ve çevirileri
 
-server = sunucu
-routes = rotalar
-views = görünümler
-layouts = düzenler
-partials = kısmi parçalar
+- server = sunucu
+- routes = rotalar
+- views = görünümler
+- layouts = düzenler
+- partials = kısmi parçalar
 
 ---
 
 ### Proje içinde kullanılan class ve ıd isimlendirmelerinin çevirileri
 
-author = yazar
+- author = yazar
 
 ---
 
 #### Proje içinde kullanılan ingilizce kelimelerin çevirileri
 
-Web developer and content creator. = Web geliştiricisi ve içerik üreticisi.
+- Web developer and content creator. = Web geliştiricisi ve içerik üreticisi.
 
-Latest Posts = Son Gönderiler
-View Older Posts = Daha Eski Gönderileri Görüntüle
-person looking out though window = pencereden dışarı bakan kişi
+- Latest Posts = Son Gönderiler
+- View Older Posts = Daha Eski Gönderileri Görüntüle
+- person looking out though window = pencereden dışarı bakan kişi
 
 ---
 
